@@ -1,13 +1,13 @@
 // 8 product cards: [name, image file]
-const items = [["Spicy Burger", "burger"], ["French Fry", "fries"], ["Pasta", "pasta"], ["Sandwich", "sandwich"], ["Cold Drinks", "drink"], ["Combo 1", "combo1"], ["Combo 2", "combo2"], ["Combo 3", "combo3"]];
-document.getElementById("products").innerHTML = items.map(([name, img]) => `
+const items = [["Spicy Burger", "burger",149], ["French Fry", "fries",79], ["Pasta", "pasta",129], ["Sandwich", "sandwich",99], ["Cold Drinks", "drink",49], ["Combo 1", "combo1",199], ["Combo 2", "combo2",249], ["Combo 3", "combo3",299]];
+document.getElementById("products").innerHTML = items.map(([name, img,price]) => `
   <div class="card">
-    <a href="#" class="heart">♥</a>
+    <a href="#" class="heart">♡</a>
     <img src="IMAGES/${img === "burger" ? "BURGER" : img}.png" alt="${name}">
     <span class="stars">★★★★☆</span>
     <h3>${name}</h3>
     <p>Get a 20% Discount On First Order</p>
-    <span class="price">$10.90</span>
+    <span class="price">₹${price}</span>
     <div class="actions"><a href="#" class="btn">👁</a><a href="#" class="btn">🛍 Add to Cart</a></div>
   </div>`).join("");
 

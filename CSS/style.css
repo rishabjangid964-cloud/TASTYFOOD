@@ -557,6 +557,11 @@ footer li a:hover {
     padding: 12px 0
 }
 
+svg {
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
 @media(max-width:900px) {
 
     .hero .wrap,
