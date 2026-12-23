@@ -3,7 +3,7 @@ const items = [["Spicy Burger", "burger"], ["French Fry", "fries"], ["Pasta", "p
 document.getElementById("products").innerHTML = items.map(([name, img]) => `
   <div class="card">
     <a href="#" class="heart">♥</a>
-    <img src="images/${img}.png" alt="${img}.png">
+    <img src="IMAGES/${img === "burger" ? "BURGER" : img}.png" alt="${name}">
     <span class="stars">★★★★☆</span>
     <h3>${name}</h3>
     <p>Get a 20% Discount On First Order</p>
