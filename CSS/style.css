@@ -75,6 +75,14 @@ p {
     margin: auto
 }
 
+.clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10px;
+    height: 10px;
+}
+
 section {
     padding: 65px 0
 }
